@@ -1,0 +1,232 @@
+/* ---- CSS ---- */ 
+
+/* ---- root initializes colors, sizes.. as variables ---- */
+:root {
+/* ---- color ---- */
+    --header-bg: #514B3F; /*olive*/
+    --footer-bg: #514B3F;
+    --p-onivory: #514B3F;
+    --buttonlink: #514B3F;
+    --btn-bg: #514B3F;
+    --background: #F4F1EC; /*ivory*/
+    --p-onolive: #F4F1EC;       
+    --hn-title: #D8B45B; /*gold*/
+    --border: #C49A52; /*antique*/
+    --links: #531920; /*burgundy*/
+    --key-ofcard: #531920;
+    --bg-badge: #531920;
+    --bg-key: rgba(188,137,141,0.45); /*rose*/
+    --intro-txt: #654321; /*wood*/
+    --shadow: #654321;
+    --date-p: #654321;
+/* ---- font-size ---- */ 
+    --txt-header: 1.4rem;
+    --txt-footer: 0.9rem;
+}
+
+*{ box-sizing: border-box; } /* elements don't exceed their dimensions */
+
+/* ---- properties applied on all body elements ---- */
+body {
+    margin: 0; /* removes the default 8px margin added by browser */
+    font-family: sans-serif; 
+    line-height: 1.6rem;
+    color: var(--p-onivory);
+    background-color: var(--background);
+}
+
+ /* ---- Header ---- */
+header {
+    display: grid;
+    grid-template-columns: auto auto auto auto; /* 4 columns */
+    align-items: center;
+    column-gap: 16px; /* space between columns */
+    padding: 12px max(24px, calc((100% - 1152px) / 2)); /* 1152px is a max common width used to center content */
+    background: var(--header-bg);
+    color: var(--p-onolive);
+    border-bottom: 4px solid var(--border);}
+
+header img { grid-column: 1;
+             grid-row: 1 / 4; /* spans 3 rows to center logo */
+             object-fit: cover; /* crops sides of logo to avoid stretching it */
+             border-radius: 50%; }
+
+ /* ---- 3-line text on the right of logo ---- */
+header h1, header p { grid-column: 2;
+                      margin: 0;
+                      font-size: var(--txt-header); } 
+ /* ---- first line : ---- */
+header h1 { font-family: serif;
+            color: var(--hn-title); }
+ /* ---- second line : ---- */
+header p:nth-of-type(1) {font-size: var(--p-header);
+                         color: var(--p-onolive);}
+/* ---- third line : ---- */ 
+header p:nth-of-type(2) { text-align: left;
+                          color: var(--hn-title); }
+
+/* ---- Home--Catalogue--Events--Join ---- */
+nav { grid-column: 3; 
+      grid-row: 1 / 4; /* spans 3 rows to center links */
+      display: flex; /* row direction by default */
+      justify-content: center;
+      gap: 8px; }
+nav a { padding: 12px 12px; 
+        color: var(--p-onolive); 
+        font-weight: 600; 
+        border-bottom: 4px solid transparent; }
+nav a:hover { color: var(--hn-title);
+              border-bottom-color: var(--border); }
+
+/* ---- search  bar ---- <input> whose type attribute is search */ 
+input[type="search"] {
+    grid-column: 4;
+    grid-row: 1 / 4;
+    width: 360px;
+    padding: 12px 12px;
+    color: var(--p-onivory);
+    background-color: var(--background);
+    border: 2px solid var(--border);
+    border-radius: 4px;
+}
+
+/* ----Page Layout---- */
+main{
+  padding:24px;
+}
+/* ----only <main> that includes <article>---- */
+main:has(article) { display: flex;
+                    flex-direction: column;
+                    align-items: stretch; }
+
+main:has(article) > * { order: 1; }  /* arranges direct children */
+
+h1{ order: 0;  /* moves headings and paragraphs above everything else */
+    padding: 10px 0 ; }
+h1, h2 { font-family: serif;
+         font-size: 1.6rem;}
+ 
+#intro { color:var(--intro-txt);
+         font-size: 1.4rem; }
+
+/* ----Jump to---- , margin changes the default space of <p> which is 16px 0 */
+#jump { font-size: 1.3rem;
+        padding: 24px 0; 
+        margin: 12px 0;}
+/* ----links---- */
+#jump a{ color: var(--links); }
+
+/* ----Filter buttons---- */
+#filter { display: flex; 
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 12px;
+          font-size: 1.2rem; }
+
+#filter a {
+    margin: 0;
+    padding: 6px 12px;
+    color: var(--buttonlink);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    font-size: 1.4rem
+    text-decoration: none;
+}
+/* ----ALL button & hover effect---- */
+#filter a:first-of-type, #filter a:hover { background-color: var(--links);
+                                           color: var(--p-onolive); }
+
+/* ----Welcome audio---- */
+audio { width: 100%;
+        border: 2px solid var(--border);
+        border-radius: 25px;}
+
+
+/* ----Event Cards---- photo on the left, text on the right */
+article {
+    display: grid;
+    grid-template-columns: 45% 1fr; /* 2 columns */
+    grid-template-rows: auto auto auto auto auto; /* 4 rows, defined by 5 lines */
+    column-gap: 24px;
+    margin-top: 24px; /* space between cards */
+    background-color: var(--background);
+    border: 4px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 4px 4px var(--shadow);
+    overflow: hidden;  /* clips the photo to the rounded corners */ }  
+
+/* ----LEFT SIDE---- */
+article > figure { grid-column: 1;
+                   grid-row:1/6;
+                   margin:0;}
+article > figure img {display: block;
+                      width:100%;
+                      height:100%;
+                      object-fit: cover;}
+
+/* ----RIGHT SIDE---- */
+article > :not(figure) { grid-column: 2; /* puts everything except the photo in column 2 */
+                         justify-self: start; /* align all text left */ }
+
+/* ----READINGS-WORKSHOPS-STORY TIME---- */
+article .key {
+    margin-top: 24px;
+    padding: 6px 12px;
+    background-color: var(--bg-key);
+    color: var(--key-ofcard);
+    border-radius: 8px;
+    font-family: serif;
+    font-size:1.3rem ;
+    font-weight: 600;
+}
+.badge {
+    display: inline-block;
+    margin-left: 24px;
+    padding: 6px 12px;
+    font-family: serif;
+    font-size: 1.3rem;
+    color: var(--p-onolive);
+    background-color: var(--bg-badge);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+}
+
+article h2 { margin: 6px 0;}
+.date { color: var(--date-p);
+        font-size: 1.1rem; }
+
+.invite { margin-top: 2px;
+          font-size: 1.2rem }
+
+
+/* ----LEARM MORE- REGISTER- DETAILS---- */
+article > a { 
+    font-family: serif;
+    margin-bottom: 24px;
+    padding: 18px 16px;
+    background-color: var(--btn-bg);
+    color: var(--p-onolive);
+    border-radius: 8px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-decoration: none; /* removes the line under link */ }
+
+article > a:hover { background-color: var(--links); }
+
+
+/* ---- Footer ---- */
+footer {
+    display: flex;  /* row direction by default */ 
+    flex-wrap: wrap; /* flexible content on small screens */
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 24px 24px;
+    color: var(--p-onolive);
+    background: var(--footer-bg);
+    border-top: 4px solid var(--border);
+    
+}
+footer a, #tel  { color: var(--hn-title); }
+
+

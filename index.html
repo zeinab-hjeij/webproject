@@ -1,0 +1,97 @@
+﻿ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="styleindex.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <!-- The logo and title of our library -->
+        <img src="img/Logo.png" alt="Logo" width="100px" height="100px">
+        <h1>CEDAR PUBLIC LIBRARY</h1>
+        <p>Municipal Library of Nabatye-Lebanon</p>
+        <p>مكتبة الآرز العامة</p>
+        <!-- The pages bar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalogue.html">Catalogue</a>
+            <a href="events.html">Events</a>
+            <a href="join.html">Join</a>
+        </nav>
+        <!-- The page search -->
+        <input type="search" name="search" placeholder="&#8981; Search library books, resources...">
+    </header>
+    <main>
+        <img src="img/Library.jpeg" width="1200px" height="400px">
+        <article>
+            <section>
+                <h2>About Our Library</h2>
+                <p>Our <abbr title="Cedar Public Library"><strong>CPL</strong></abbr> in Nabatye offers <em>free access
+                        to books, welcoming
+                        reading spaces, and educational programs for residents of all ages.</em> Located in the heart of
+                    the city
+                    , we house thousands of books, digital resources, and historical archives that preserve and
+                    celebrate our local heritage.</p>
+                <blockquote>
+                    "Reading opens the doors to knowledge, preserves our cultural memory, and brings our community
+                    together."
+                    <cite>--Eng. Neda Libram, Library Chairperson</cite>
+                </blockquote>
+            </section>
+            <hr>
+            <section id="mapblock">
+                <h2>Interactive Floor Plan &amp; Map</h2>
+                <p>click on different areas to explore our spaces:</p>
+                <img id="mapimg" src="img/Library_Map.jpg" alt="Map of our library" width="800px" height="400px"
+                    usemap="#library_map">
+                <map  name="library_map">
+                    <area  shape="rect" coords="45, 58, 300, 335" href="main_reading_hall.html" target="_blank"
+                        alt="Main Reading Hall">
+                    <area shape="circle" coords="465, 280, 66" href="Lebanese_Heritage_Archieves.html" target="_blank"
+                        alt="Lebanese Heritage Archives">
+                </map>
+            </section>
+        </article>
+        <aside>
+            <h3>Opening Hours</h3>
+            <dl>
+                <dt>&#9716; Monday - Friday:
+                    <dd><p><time datetime="5:00">5:00 AM</time> - <time datetime="19:00">7:00 PM</time></p></dd>
+                </dt>
+                    <dt>&#9716; Saturday:
+                <dd><p>9:00 AM - 4:00 PM</p></dd>
+                    </dt>
+                <dt>&#9716; Sunday:
+                    <dd>Closed</dd>
+                </dt>
+                <dt>&#9716; Holidays:
+                    <dd>Closed</dd>
+                </dt>
+            </dl>
+        </aside>
+        <section>
+            <h3>Location &amp; Contact</h3>
+            <p>&#128205; Main Street, Nabatye, Lebanon</p>
+            <p>&#9742; +961 07 763 589</p>
+            <p>&#9993; info@cedarlibrary.gov.lb</p>
+        </section>
+        <section>
+            <h3>Quick Links</h3>
+            <p><a href="#">Get a Library Gard</a></p>
+            <p><a href="#">Browse Book Catalogue</a></p>
+            <p><a href="#">Book a Study Table</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Cedar Public Library - Municipality of Nabatye-Lebanon. All rights reserved for MALYZA. |
+            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span id="tel">+961 07 763
+                589</span></small>
+        </p>
+    </footer>
+</body>
+
+</html>
