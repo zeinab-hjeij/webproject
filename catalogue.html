@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue Page</title>
+    <link rel="stylesheet" href="stylecatalogue.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <!-- The logo and title of our library -->
+        <img src="img/Logo.png" alt="Logo" width="100px" height="100px">
+        <h1>CEDAR PUBLIC LIBRARY</h1>
+        <p>Municipal Library of Nabatye-Lebanon</p>
+        <p>مكتبة الآرز العامة</p>
+        <!-- The pages bar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalogue.html">Catalogue</a>
+            <a href="events.html">Events</a>
+            <a href="join.html">Join</a>
+        </nav>
+        <!-- The page search -->
+        <input  type="search" placeholder="&#8981; Search library books, resources...">
+    </header>
+
+    <main>
+        <div class="intro">
+            <h1>Library Book Catalogue</h1>
+            <p>Browse our collection of books, history, and literature. Type below to search instantly.</p>
+            <label for="search">Search by Title or Author:</label>
+            <input id="typesearch" type="search" placeholder="Type here to search" id="searchInput">
+            <input id="typebutton" type="button" value="&#8981;">
+            <p>Showing 8 matching titles | Live search results updated instantly</p>
+        </div>
+        <table>
+            <caption>Available Library Books (Cedar Public Library Collection)</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Title</th>
+                    <th scope="col">Book Cover</th>
+                    <th scope="col">Author</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Shelf</th>
+                </tr>
+            </thead>
+            <tbody id="table_elemnt">
+                        
+            </tbody>
+
+            <tfoot>
+
+                <tr>
+
+                    <th scope="col" colspan="4">Total Books</th>
+
+                    <th scope="col" colspan="2">8 Books</th>
+
+                </tr>
+        </tfoot>
+        </table>
+        <h2>Browse Book Genres</h2>
+        <ul class="mainlist">            
+            <li>Literature
+                <ul>
+                    <li>Poetry</li>
+                    <li>Novels</li>
+                </ul>
+            </li>
+            <li>History
+                <ul>
+                    <li>Lebanese History</li>
+                    <li>World History</li>
+                </ul>
+            </li>
+            <li>Science
+                <ul>
+                    <li>Autonomy</li>
+                    <li>Physics</li>
+                </ul>
+            </li>
+        </ul>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Cedar Public Library - Municipality of Nabatye-Lebanon. All rights reserved for MALYZA. |
+            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span id="tel">+961 07 763
+                589</span></small>
+        </p>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>

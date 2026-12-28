@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Page</title>
+    <link rel="stylesheet" href="styleevents.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <!-- The logo and title of our library -->
+        <img src="img/Logo.png" alt="Logo" width="100px" height="100px">
+        <h1>CEDAR PUBLIC LIBRARY</h1>
+        <p>Municipal Library of Nabatye-Lebanon</p>
+        <p>مكتبة الآرز العامة</p>
+        <!-- The pages bar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalogue.html">Catalogue</a>
+            <a href="events.html">Events</a>
+            <a href="join.html">Join</a>
+        </nav>
+        <!-- The page search -->
+        <input type="search" name="search" placeholder="&#8981; Search library books, resources...">
+    </header>
+
+    <main>
+        <h1>Upcoming Library Events</h1>
+        <p id="intro" >Discover poetry readings, workshops, and children's activities at Cedar Public Library.</p>
+        <h2>Library Welcome Audio</h2>
+        <audio controls>
+            <source src="media/welcome(mp3).mp3" type="audio/mpeg">
+            <source src="media/welcome(wav).wav" type="audio/wav">
+            Your browser does not support Audio Tags.
+        </audio>
+        <p id="jump">jump to: <a href="#poetry">Poetry Reading</a> | <a href="#bookbinding">Bookbinding Workshop</a> | <a
+                href="#children">Children's Story Time</a></p>
+        <p id="filter" >Filter Events: <a href="#all">All</a> <a href="#readings">Readings</a> <a href="#workshops">Workshops</a> <a
+                href="#story_time">Story Time</a></p>
+        <article id="poetry" >
+            <p class="key" >READINGS <span class="badge">New</span></p>
+            <h2>Poetry Reading Evening</h2>
+            <p class="date" >January 15, 2027 . <time datetime="20:00">8:00 PM</time> . Main Reading Hall</p>
+            <p class="invite" >Join us in the main hall for an evening of classic and modern Lebanese poetry, accompanied
+                by acoustic oud music.</p>
+            <a href="reading.html">Learn More</a>
+            <figure>
+                <img src="img/Reading.jpg" alt="The Reading Room" width="400px" height="300px">
+            </figure>
+        </article>
+
+        <article id="bookbinding" >
+            <p class="key" >WORKSHOPS</p>
+            <h2>Bookbinding &amp; Preservation Workshop</h2>
+            <p class="date" >January 22, 2027 . <time datetime="15:00">3:00 PM</time> . Craft Studio</p>
+            <p class="invite" >A beginner-friendly workshop teaching traditional hand-stitching, spine repair, and book
+                reservation with artisan Rami Hedded.</p>
+            <a href="register.html">Register</a>
+            <figure>
+                <img src="img/Workshop.jpg" alt="The Workshop" width="400px" height="300px">
+            </figure>
+
+        </article>
+        <article id="children" >
+            <p class="key" >STORY TIME</p>
+            <h2>Children's Cedar Story Time</h2>
+            <p class="date" >January 25, 2027 . <time datetime="10:30">10:30 AM</time> . Ride Corner</p>
+            <p class="invite" >Bring your little ones for fun stories, folktales, and interactive songs every Friday morning.</p>
+            <a href="story_time.html">Details</a>
+            <figure>
+                <img src="img/Story.jpg" alt="Reading Story for Children's" width="400px" height="300px">
+            </figure>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cedar Public Library - Municipality of Nabatye-Lebanon. All rights reserved for MALYZA. |
+            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span id="tel">+961 07 763
+                589</span></small>
+        </p>
+    </footer>
+<script src="./script.js"></script>
+</body>
+
+</html>

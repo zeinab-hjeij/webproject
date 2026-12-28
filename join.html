@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Library</title>
+    
+    <link rel="stylesheet" href="stylejoin.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <!-- The logo and title of our library -->
+        <img src="img/Logo.png" alt="Logo" width="100px" height="100px">
+        <h1>CEDAR PUBLIC LIBRARY</h1>
+        <p>Municipal Library of Nabatye-Lebanon</p>
+        <p>مكتبة الآرز العامة</p>
+        <!-- The pages bar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalogue.html">Catalogue</a>
+            <a href="events.html">Events</a>
+            <a href="join.html">Join</a>
+        </nav>
+        <!-- The page search -->
+        <input type="search" name="search" placeholder="&#8981; Search library books, resources...">
+    </header>
+    <main>
+        <h1>Join the Library</h1>
+        <p class="intro">Become a member today</p>
+        <form onsubmit="submitForm(event)" onreset="clearErrors()">
+            <fieldset>
+                <legend>Your information</legend>
+                <div class="row">
+                    <label for="fullName">Full name:</label>
+                    <input type="text" name="fullName" id="fullName" onkeyup="validateName()">
+                    <span id="name-error"></span>
+                </div>
+                <div class="row">
+                    <label for="email">Email:</label>
+                    <input type="text" name="email" id="email" onkeyup="validateEmail()">
+                    <span id="email-error"></span>
+                </div>
+                <div class="row">
+                    <label for="phone">Phone Number (+961):</label>
+                    <input type="text" name="phone" id="phone" onkeyup="validatePhone()">
+                    <span id="phone-error"></span>
+                </div>
+                <div class="row">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" name="dob" id="dob" onchange="handleDOB()">
+                    <span id="dob-error"></span>
+                </div>
+                <div class="row">
+                    <label for="age">Age:</label>
+                    <input type="text" name="age" id="age" disabled readonly>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Membership Details</legend>
+                <div class="row">
+                    <span>Membership Type:</span>
+                    <div class="choices">
+                        <span><input type="radio" name="membership" id="child" value="child" required> <label for="child">Child</label></span>
+                        <span><input type="radio" name="membership" id="student" value="student" required> <label for="student">Student</label></span>
+                        <span><input type="radio" name="membership" id="adult" value="adult" required> <label for="adult">Adult</label></span>
+                    </div>
+                </div>
+                <div class="row">
+                    <span>Interests:</span>
+                    <div class="choices">
+                        <span><input type="checkbox" name="interests" id="reading" value="reading"> <label for="reading">Reading &amp; Literature</label></span>
+                        <span><input type="checkbox" name="interests" id="community" value="community"> <label for="community">Community Workshops</label></span>
+                        <span><input type="checkbox" name="interests" id="children" value="children"> <label for="children">Children's Programs</label></span>
+                    </div>
+                </div>
+                <div class="row">
+                    <label for="books">Preferred Section:</label>
+                    <select name="books" id="books">
+                        <option value="arabic">Arabic Books</option>
+                        <option value="english">English Books</option>
+                        <option value="french">French Books</option>
+                    </select>
+                </div>
+                <div class="row">
+                    <label for="notes">Notes (Optional):</label>
+                    <textarea name="notes" id="notes" rows="3" cols="60" placeholder="Comments..."></textarea>
+                </div>
+            </fieldset>
+            <span id="submit-error" style="color: red;"></span>
+            <br>
+            <button type="submit">Submit Application</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cedar Public Library - Municipality of Nabatye-Lebanon. All rights reserved for MALYZA. |
+            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span id="tel">+961 07 763
+                589</span></small>
+        </p>
+    </footer>
+    <script src="./joinform.js"></script>
+</body>
+
+</html>
