@@ -7,7 +7,7 @@
     --footer-bg: #514B3F;
     --p-onivory: #514B3F;
     --hn-bg: #514B3F;
-    --available:#514B3F; 
+    --available:#4D5965;/*smokey blue*/ 
     --background: #F4F1EC; /*ivory*/
     --p-onolive: #F4F1EC;       
     --hn-title: #D8B45B; /*gold*/
@@ -16,9 +16,10 @@
     --button: #531920;
     --bg-th:#531920;
     --list-txt:#531920;
-    --borrowed : rgb(188,137,141); /*rose*/ 
-    --received: #654321; /*wood*/
+    --borrowed : #5E3457; /*purple*/
+    --received: #82412D; /*reddish brown*/
     --shadow: #654321;
+    --tb-highlight: rgba(196,154,82,0.2);/*rose*/
 /* ---- font-size ---- */ 
     --txt-header: 1.4rem;
     --txt-footer: 0.9rem;
@@ -178,12 +179,12 @@ thead th { padding: 12px 12px;
            border-radius: 4px solid var(--border); }
 
 tbody th { color: var(--bg-th);  
-           background-color:var(--border);
+           background-color:var(--tb-highlight);
            padding : 6px;        
            vertical-align: middle;
            font-size: var(--tableheads); 
            font-family: serif;}
-tbody tr:hover td { background-color:var(--border); } /* one complete row */ 
+tbody tr:hover td { background-color:var(--tb-highlight); } /* one complete row */ 
 
 tfoot th { padding: 12px 12px;
            text-align: center;
@@ -202,7 +203,7 @@ td { padding: 10px 10px;
 /* ----Book Status---- */
 .available { color: var(--available); font-weight: 700; }
 .borrowed { color: var(--borrowed); font-weight: 700; }
-.recieved { color: var(--recieved); font-weight: 700; }
+.received { color: var(--recieved); font-weight: 700; }
 
 /* ----Browse Book Genres---- */
 h2{ margin-bottom:0;
