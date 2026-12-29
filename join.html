@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join Library</title>
-    
+    <title>CEDAR PUBLIC LIBRARY</title>
+    <link rel="icon" type="image/png" href="img/Logo.png">
     <link rel="stylesheet" href="stylejoin.css" type="text/css">
 </head>
 
@@ -34,22 +34,22 @@
                 <legend>Your information</legend>
                 <div class="row">
                     <label for="fullName">Full name:</label>
-                    <input type="text" name="fullName" id="fullName" onkeyup="validateName()">
+                    <input type="text" name="fullName" id="fullName" onkeyup="validateName()" required>
                     <span id="name-error"></span>
                 </div>
                 <div class="row">
                     <label for="email">Email:</label>
-                    <input type="text" name="email" id="email" onkeyup="validateEmail()">
+                    <input type="text" name="email" id="email" onkeyup="validateEmail()" required>
                     <span id="email-error"></span>
                 </div>
                 <div class="row">
                     <label for="phone">Phone Number (+961):</label>
-                    <input type="text" name="phone" id="phone" onkeyup="validatePhone()">
+                    <input type="text" name="phone" id="phone" onkeyup="validatePhone()" required>
                     <span id="phone-error"></span>
                 </div>
                 <div class="row">
                     <label for="dob">Date of Birth:</label>
-                    <input type="date" name="dob" id="dob" onchange="handleDOB()">
+                    <input type="date" name="dob" id="dob" onchange="handleDOB()" required>
                     <span id="dob-error"></span>
                 </div>
                 <div class="row">
@@ -63,17 +63,23 @@
                 <div class="row">
                     <span>Membership Type:</span>
                     <div class="choices">
-                        <span><input type="radio" name="membership" id="child" value="child" required> <label for="child">Child</label></span>
-                        <span><input type="radio" name="membership" id="student" value="student" required> <label for="student">Student</label></span>
-                        <span><input type="radio" name="membership" id="adult" value="adult" required> <label for="adult">Adult</label></span>
+                        <span><input type="radio" name="membership" id="child" value="child" required> <label
+                                for="child">Child</label></span>
+                        <span><input type="radio" name="membership" id="student" value="student" required> <label
+                                for="student">Student</label></span>
+                        <span><input type="radio" name="membership" id="adult" value="adult" required> <label
+                                for="adult">Adult</label></span>
                     </div>
                 </div>
                 <div class="row">
                     <span>Interests:</span>
                     <div class="choices">
-                        <span><input type="checkbox" name="interests" id="reading" value="reading"> <label for="reading">Reading &amp; Literature</label></span>
-                        <span><input type="checkbox" name="interests" id="community" value="community"> <label for="community">Community Workshops</label></span>
-                        <span><input type="checkbox" name="interests" id="children" value="children"> <label for="children">Children's Programs</label></span>
+                        <span><input type="checkbox" name="interests" id="reading" value="reading"> <label
+                                for="reading">Reading &amp; Literature</label></span>
+                        <span><input type="checkbox" name="interests" id="community" value="community"> <label
+                                for="community">Community Workshops</label></span>
+                        <span><input type="checkbox" name="interests" id="children" value="children"> <label
+                                for="children">Children's Programs</label></span>
                     </div>
                 </div>
                 <div class="row">
@@ -98,10 +104,11 @@
 
     <footer>
         <p>&copy; 2026 Cedar Public Library - Municipality of Nabatye-Lebanon. All rights reserved for MALYZA. |
-            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span id="tel">+961 07 763
-                589</span></small>
+            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span
+                    id="tel">+961 07 763 589</span></small>
         </p>
     </footer>
+
     <script src="./joinform.js"></script>
 </body>
 

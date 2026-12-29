@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catalogue Page</title>
+    <title>CEDAR PUBLIC LIBRARY</title>
+    <link rel="icon" type="image/png" href="img/Logo.png">
     <link rel="stylesheet" href="stylecatalogue.css" type="text/css">
 </head>
 
@@ -23,7 +24,7 @@
             <a href="join.html">Join</a>
         </nav>
         <!-- The page search -->
-        <input  type="search" placeholder="&#8981; Search library books, resources...">
+        <input type="search" placeholder="&#8981; Search library books, resources...">
     </header>
 
     <main>
@@ -34,6 +35,16 @@
             <input id="typesearch" type="search" placeholder="Type here to search" id="searchInput">
             <input id="typebutton" type="button" value="&#8981;">
             <p>Showing 8 matching titles | Live search results updated instantly</p>
+        </div>
+        <div style="margin-bottom: 15px;">
+            <button class="filter-btn" data-category="All">الكل</button>
+            <button class="filter-btn" data-category="روايات">روايات</button>
+            <button class="filter-btn" data-category="خيال علمي">خيال علمي</button>
+            <button class="filter-btn" data-category="تطوير الذات">تطوير الذات</button>
+            <button class="filter-btn" data-category="تاريخ">تاريخ</button>
+            <button class="filter-btn" data-category="فانتازيا">فانتازيا</button>
+            <button class="filter-btn" data-category="Arabic">كتب عربية</button>
+            <button class="filter-btn" data-category="English">كتب انجليزية</button>
         </div>
         <table>
             <caption>Available Library Books (Cedar Public Library Collection)</caption>
@@ -48,22 +59,17 @@
                 </tr>
             </thead>
             <tbody id="table_elemnt">
-                        
             </tbody>
-
             <tfoot>
 
                 <tr>
-
                     <th scope="col" colspan="4">Total Books</th>
-
                     <th scope="col" colspan="2">8 Books</th>
-
                 </tr>
-        </tfoot>
+            </tfoot>
         </table>
         <h2>Browse Book Genres</h2>
-        <ul class="mainlist">            
+        <ul class="mainlist">
             <li>Literature
                 <ul>
                     <li>Poetry</li>
@@ -87,8 +93,9 @@
     </main>
     <footer>
         <p>&copy; 2026 Cedar Public Library - Municipality of Nabatye-Lebanon. All rights reserved for MALYZA. |
-            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span id="tel">+961 07 763
-                589</span></small>
+            <small>Email: <a href="mailto:info@cedarlibrary.gov.lb">info@cedarlibrary.gov.lb</a> | Phone: <span
+                    id="tel">+961 07 763
+                    589</span></small>
         </p>
     </footer>
     <script src="./script.js"></script>
