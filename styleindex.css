@@ -10,7 +10,7 @@
     --hover-txt:#514B3F; 
     --background: #F4F1EC; /*ivory*/
     --p-onolive: #F4F1EC;       
-    --hn-title: #D4A359; /*gold*/
+    --hn-title: #D8B45B; /*gold*/
     --border: #C49A52; /*antique*/
     --txt-quote: #531920; /*burgundy*/
     --abbr: #531920;
@@ -24,6 +24,7 @@
 /* ---- font-size ---- */ 
     --txt-header: 1.4rem;
     --txt-footer: 0.9rem;
+    --p-header: 1rem;
     --col1-titles: 1.6rem;
     --quote-size: 1.4rem;
     --cite-size: 0.9rem;

@@ -39,12 +39,12 @@
                 </div>
                 <div class="row">
                     <label for="email">Email:</label>
-                    <input type="text" name="email" id="email" onkeyup="validateEmail()" required>
+                    <input type="email" name="email" id="email" onkeyup="validateEmail()" required>
                     <span id="email-error"></span>
                 </div>
                 <div class="row">
                     <label for="phone">Phone Number (+961):</label>
-                    <input type="text" name="phone" id="phone" onkeyup="validatePhone()" required>
+                    <input type="tel" name="phone" id="phone" onkeyup="validatePhone()" required>
                     <span id="phone-error"></span>
                 </div>
                 <div class="row">
@@ -64,22 +64,22 @@
                     <span>Membership Type:</span>
                     <div class="choices">
                         <span><input type="radio" name="membership" id="child" value="child" required> <label
-                                for="child">Child</label></span>
+                             class="weight"    for="child">Child</label></span>
                         <span><input type="radio" name="membership" id="student" value="student" required> <label
-                                for="student">Student</label></span>
+                             class="weight"    for="student">Student</label></span>
                         <span><input type="radio" name="membership" id="adult" value="adult" required> <label
-                                for="adult">Adult</label></span>
+                             class="weight"    for="adult">Adult</label></span>
                     </div>
                 </div>
                 <div class="row">
-                    <span>Interests:</span>
+                    <span class="label">Interests:</span>
                     <div class="choices">
                         <span><input type="checkbox" name="interests" id="reading" value="reading"> <label
-                                for="reading">Reading &amp; Literature</label></span>
+                           class="weight"   for="reading">Reading &amp; Literature</label></span>
                         <span><input type="checkbox" name="interests" id="community" value="community"> <label
-                                for="community">Community Workshops</label></span>
+                            class="weight"     for="community">Community Workshops</label></span>
                         <span><input type="checkbox" name="interests" id="children" value="children"> <label
-                                for="children">Children's Programs</label></span>
+                            class="weight"     for="children">Children's Programs</label></span>
                     </div>
                 </div>
                 <div class="row">

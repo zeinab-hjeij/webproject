@@ -22,6 +22,7 @@
 /* ---- font-size ---- */ 
     --txt-header: 1.4rem;
     --txt-footer: 0.9rem;
+    --p-header: 1rem;
 }
 
 *{ box-sizing: border-box; } /* elements don't exceed their dimensions */
@@ -92,7 +93,7 @@ input[type="search"] {
 
 /* ----Page Layout---- */
 main{
-  padding:24px;
+  padding:20px 100px;
 }
 /* ----only <main> that includes <article>---- */
 main:has(article) { display: flex;
@@ -101,13 +102,15 @@ main:has(article) { display: flex;
 
 main:has(article) > * { order: 1; }  /* arranges direct children */
 
-h1{ order: 0;  /* moves headings and paragraphs above everything else */
-    padding: 10px 0 ; }
-h1, h2 { font-family: serif;
-         font-size: 1.6rem;}
+h1{ 
+    padding: 0; }
+main h2 {
+          font-family: serif;
+          font-size: 2rem;}
  
 #intro { color:var(--intro-txt);
-         font-size: 1.4rem; }
+         font-size: 1.4rem; 
+         margin-top:4px;}
 
 /* ----Jump to---- , margin changes the default space of <p> which is 16px 0 */
 #jump { font-size: 1.3rem;

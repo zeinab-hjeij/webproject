@@ -25,6 +25,7 @@
     --big-title:1.5rem;
     --tableheads: 1.3rem;
     --text: 1.2rem;
+    --p-header: 1rem;
 }
 
 *{ box-sizing: border-box; } /* borders and padding don't expand elements beyond their dimensions */
@@ -45,7 +46,7 @@ header {
     align-items: center;
     column-gap: 16px; /* space between columns */
     padding: 12px max(24px, calc((100% - 1152px) / 2)); /* 1152px is a max common width used to center content */
-    background: var(--header-bg);
+    background-color : var(--header-bg);
     color: var(--p-onolive);
     border-bottom: 4px solid var(--border);}
 
@@ -93,13 +94,6 @@ input[type="search"] {
     border-radius: 4px;
 }
 
-body {
-    font-family: sans-serif; 
-    line-height: 1.6rem;
-    font-size: var(--text);
-    color: var(--p-onivory);
-    background-color: var(--background);
-}
 
 /* ----Page layout: one column (search card, table, genres)---- */
 main {
@@ -185,7 +179,8 @@ thead th { padding: 12px 12px;
 
 tbody th { color: var(--bg-th);  
            background-color:var(--border);
-           padding : 6px;                     vertical-align: middle;
+           padding : 6px;        
+           vertical-align: middle;
            font-size: var(--tableheads); 
            font-family: serif;}
 tbody tr:hover td { background-color:var(--border); } /* one complete row */ 
@@ -220,7 +215,7 @@ h2{ margin-bottom:0;
     border-radius: 0 0 8px 8px;
 }
 
-.mainlist { color: var(--list-txt); }
+.mainlist { padding: 35px; color: var(--list-txt); }
 .mainlist ul {color: var(--p-onivory); } /* inner list */
 
 /* ---- Footer ---- */
@@ -237,5 +232,3 @@ footer {
     
 }
 footer a, #tel  { color: var(--hn-title); }
-
-
