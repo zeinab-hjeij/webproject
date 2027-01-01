@@ -221,4 +221,51 @@ footer {
 footer a, #tel  { color: var(--hn-title); }
 
 
+/* ----Screens 600px and narrower---- */
+@media (max-width: 600px) {
+
+    :root {
+        --txt-header: 1.2rem;
+        --p-header: 0.85rem;
+        --col1-titles: 1.1rem;
+        --quote-size: 1rem;
+        --cite-size: 0.8rem;
+    }
+
+/* ----Header: logo then text then nav then search---- */
+    header {
+        display: flex;
+        flex-direction: column; /* each element on its own row */
+        align-items: center;
+        gap: 8px;
+    }
+    nav a {     
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    input[type="search"] {
+        width : 96%;
+    }
+
+/* ----Main: one column---- */
+    main {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+        overflow-wrap: anywhere; /* breaks long email */
+    }
+    article, aside, main > section {  width:96%;}
+    main > img { width: 96%; aspect-ratio: 16 / 9;}
+
+    /* ----Footer: items under each other---- */
+    footer {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+
 

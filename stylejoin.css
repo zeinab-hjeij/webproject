@@ -135,7 +135,7 @@ legend { padding: 0 12px;
 
 .row { display: grid;
        grid-template-columns: 50% 50%;
-       align-items: left;
+       align-items: start;
        column-gap: 8px; 
        margin-top: 8px; }
 
@@ -206,6 +206,64 @@ footer {
 }
 footer a, #tel  { color: var(--hn-title);
                   font-size: var(--txt-footer); }
+
+/* ----Screens: 600px and narrower---- */
+@media (max-width: 600px) {
+
+    :root {
+        --txt-header: 1.2rem;
+        --p-header: 0.85rem;
+        --h1-join: 1.8rem;
+        --hn-txt: 1.1rem;
+        --legend-size: 1.3rem;
+        --mini-titles: 1rem;
+    }
+
+/* ----Header: one element per row---- */
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+        padding: 10px;
+    }
+    nav { flex-wrap: wrap;
+          gap: 2px; }
+    header input[type="search"] { width: 96%; }
+
+/* ----Main and form---- */
+    main { margin: 12px;}
+    main h1 { line-height: 1.2; }
+    .intro { margin-bottom: 20px; }
+    
+    fieldset {
+        margin: 12px;
+        padding: 12px;   
+        width: 96%; 
+    }
+
+/* ----Label on one row, field under it---- */
+    .row { grid-template-columns: auto; }
+    label, .label { padding: 4px; }
+
+    main input,
+    main select,
+    main textarea {
+        width: 96%;
+        font-size: 1rem;
+    }
+    .weight { font-size: 1rem; }
+
+    button { width: 96%; 
+             margin: 8px; }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
 
 
 

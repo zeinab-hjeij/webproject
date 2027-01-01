@@ -232,4 +232,67 @@ footer {
 }
 footer a, #tel  { color: var(--hn-title); }
 
+/* ----Screens from 600px and narrower---- */
+@media (max-width: 600px) {
+
+    :root {
+        --txt-header: 1.2rem;
+        --p-header: 0.85rem;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column; /* each element on its own row */
+        align-items: center;
+        gap: 8px;
+    }
+    nav a {     
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    input[type="search"] {
+        width : 96%;
+    }
+
+/* ----Main: one column---- */
+    main {
+        padding: 16px;
+        display: flex;
+        flex-direction: column; 
+        width: 100%;
+        gap: 20px;     
+        overflow-wrap: anywhere; /* breaks long email */
+    }
+  
+    main h2 {
+        font-size: 1.1rem;
+        line-height: 1.1rem;
+    }
+
+    #jump a, #filter a {      
+        display: block;       /* each link on its own row */
+        width: 100%;
+        margin-top: 4px;
+    }
+    #filter {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    article > figure { align-self: stretch; }
+    article > figure img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+    /* ----Footer: items under each other---- */
+    footer {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
 

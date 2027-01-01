@@ -152,7 +152,7 @@ label { font-weight: 600;
 
 /* ----Table---- */
 table {
-    width: minmax(360px, 100%);
+    width: 100%;
     border-collapse: seperate;
     background-color: var(--background);
     border: 4px solid var(--border);
@@ -176,7 +176,7 @@ thead th { padding: 12px 12px;
            font-family: serif;
            color: var(--hn-title); 
            background-color: var(--bg-th);
-           border-radius: 4px solid var(--border); }
+           border-radius: 4px; }
 
 tbody th { color: var(--bg-th);  
            background-color:var(--tb-highlight);
@@ -233,3 +233,56 @@ footer {
     
 }
 footer a, #tel  { color: var(--hn-title); }
+
+/* ----Screens : 600px and narrower---- */
+@media (max-width: 600px) {
+
+    :root {
+        --txt-header: 1.1rem;
+        --p-header: 0.85rem;
+        --big-title: 1rem;
+        --tableheads: 0.95rem;
+    }
+
+/* ----Header: one element per row---- */
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 10px;
+    }
+    
+    nav { flex-wrap: wrap; 
+          gap: 2px; }
+    nav a { padding: 8px; }
+    input[type="search"] { width: 96%; }
+
+/* ----Main---- */
+    main { padding: 10px; }
+    main > div { margin: 14px 0;
+                 width: 96%; 
+               }
+    .intro, .mainlist { padding: 12px; }
+    main h1 { margin: -14px  0;
+              padding: 14px; 
+            }
+    #typesearch, #typebutton { width: 90%; 
+                               margin-top: 4px;
+                             }
+
+/* Table scrolls sideways inside its own box */
+    table {
+        display: block;
+        max-width: 96%;
+        overflow: auto;
+    }
+    thead th, tfoot th, tbody th, td { padding: 10px; }
+
+/* ----Footer---- */
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+   }
+}
