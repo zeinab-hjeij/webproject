@@ -24,7 +24,7 @@ body {
     align-items: center;
     margin: 0;
     padding: 24px;
-    background : url("adminbg.jpeg");
+    background-image : url("img/adminbg.jpeg");
     min-height: 100vh; /* centers it vertically */
 }
 
@@ -33,7 +33,7 @@ body {
     max-width: 90%;
     padding: 20px;
     background-color: var(--log-bg);
-    color: #F4F1EC;
+    color: #556B2F;
     border: 10px double var(--border); /* 2-layer border */
     border-radius: 25px;
     box-shadow: 0 4px 4px var(--shadow);
@@ -53,12 +53,13 @@ label {
     background-color: var(--log-bg);
     border: 2px solid var(--input-border);
     border-radius: 25px;
+    font-size: 12px;
     
 }
 
 #email:hover, #password:hover { border: 4px solid var(--btn-bg);
                                 background-color: var(--hover-bg);
-                                color: #F4F1EC;
+                                color: #556B2F;
                               }
 
 #btn { 

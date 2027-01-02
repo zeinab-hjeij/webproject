@@ -1,6 +1,6 @@
 let btn = document.getElementById("btn");
 btn.addEventListener("click", validateLogin);
-const tureemail = "ayazorkot06@gmail.com";
+const trueemail = "ayazorkot06@gmail.com";
 const trueusername = "aya zorkot";
 const truepassword = "1945";
 
@@ -11,8 +11,8 @@ function validateLogin(event) {
   const username = document.getElementById("email").value;
 
   if (
-    ((email !== tureemail && username == trueusername) ||
-      (email == tureemail && username !== trueusername)) &&
+    ((email !== trueemail && username == trueusername) ||
+      (email == trueemail && username !== trueusername)) &&
     password === truepassword
   ) {
     let members = JSON.parse(localStorage.getItem("members")) || [];
@@ -46,7 +46,7 @@ function validateLogin(event) {
   <hr>
 `;
     }
-    if (email !== tureemail && username !== trueusername) {
+    if (email !== trueemail && username !== trueusername) {
       document.getElementById("error").innerHTML = "Username or email is wrong";
     }
   } else {
